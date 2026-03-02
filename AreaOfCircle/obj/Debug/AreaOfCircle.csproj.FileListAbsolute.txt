@@ -1,0 +1,7 @@
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\bin\Debug\AreaOfCircle.exe.config
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\bin\Debug\AreaOfCircle.exe
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\bin\Debug\AreaOfCircle.pdb
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\obj\Debug\AreaOfCircle.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\obj\Debug\AreaOfCircle.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\obj\Debug\AreaOfCircle.exe
+C:\Users\1\source\repos\AreaOfCircle\AreaOfCircle\obj\Debug\AreaOfCircle.pdb
